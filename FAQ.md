@@ -12,3 +12,5 @@ in IRC, Slack, Slack or Scrollback.io
 - [RubySG Slack](http://ruby.sg/)
 - Grumpy Gits SG Slack
 - Wordpress SG Slack
+- [Scrollback We Build SG](https://scrollback.io/webuildsg)
+- We Build SG IRC #webuildsg freenode
