@@ -32,6 +32,7 @@ wb(pathToConfig).start({port:4000});
   eventProviders: [
    {
      name: 'facebook',
+     type: 'facebook',
      config: {
        auth0: {
        domain: 'webuildsg.auth0.com',
@@ -53,6 +54,7 @@ wb(pathToConfig).start({port:4000});
    },
    {
      name: 'meetup',
+     type: 'meetup',
      config: {
       key: process.env.MEETUP_API_KEY,
       country: locationSymbol,
@@ -69,6 +71,7 @@ wb(pathToConfig).start({port:4000});
   repoProviders: [
     {
      name: 'github', 
+     type: 'github',
      config: {
       version: '3.0.0',
       clientID: process.env.GITHUB_CLIENT_ID,
