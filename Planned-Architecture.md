@@ -77,7 +77,8 @@ function Event() {
     // All fields exists and are of correct type
     // Strings cannot be empty
     return Boolean;
-  }
+  },
+  'provider': String
   
  }
 
