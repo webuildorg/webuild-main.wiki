@@ -73,11 +73,10 @@ wb(pathToConfig).start({port:4000});
       version: '3.0.0',
       clientID: process.env.GITHUB_CLIENT_ID,
       clientSecret: process.env.GITHUB_CLIENT_SECRET,
-      location: process.env.LOCATION || city,
-      maxUsers: process.env.MAX_USERS || 1000,
-      maxRepos: process.env.MAX_REPOS || 50,
-      starLimit: process.env.STAR_LIMIT || 50,
-      outfile: __dirname + '/cache.json'
+      location: city,
+      maxUsers: 1000,
+      maxRepos: 50,
+      starLimit:50
     },
    }
   ]
