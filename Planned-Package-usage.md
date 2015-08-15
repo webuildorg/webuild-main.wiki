@@ -11,7 +11,7 @@ wb(pathToConfig).start({port:4000});
 
 ## Config file
 
-```
+```json
  {
   location: city,
   city: city,
