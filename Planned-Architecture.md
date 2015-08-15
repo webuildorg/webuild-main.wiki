@@ -23,16 +23,26 @@ RepoProvider.list();
 function Event() {
 
  return {
-  'id':'',
-  'name':'',
-  'description': '',
-  'location': '',
-  'url': '',
-  'group_name': '',
-  'group_url' : '',
-  'formatted_time': '',
-  'start_time': '',
-  'end_time' : ''
+  'id':String,
+  'name':String,
+  'description': String,
+  'location': String,
+  'url': URL,
+  'group_name': String,
+  'group_url' : URL,
+  'start_time': Date,
+  'end_time' : Date
+  'duplicate_events': [Event, Event, ...],
+  'formatted_time': function(){
+     return String;
+  },
+  'is_valid': function(){
+    // end_time > start_time
+    // All fields exists and are of correct type
+    // Strings cannot be empty
+    return Boolean;
+  }
+  
  }
 
 }
