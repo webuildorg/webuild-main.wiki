@@ -22,18 +22,18 @@ RepoProvider.list();
 ```
 function Event() {
 
-return {
- 'id':'',
- 'name':'',
- 'description': '',
- 'location': '',
- 'url': '',
- 'group_name': '',
- 'group_url' : '',
- 'formatted_time': '',
- 'start_time': '',
- 'end_time' : ''
-}
+ return {
+  'id':'',
+  'name':'',
+  'description': '',
+  'location': '',
+  'url': '',
+  'group_name': '',
+  'group_url' : '',
+  'formatted_time': '',
+  'start_time': '',
+  'end_time' : ''
+ }
 
 }
 ```
