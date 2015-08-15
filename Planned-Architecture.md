@@ -17,6 +17,42 @@ RepoProvider.list();
 
 ```
 
+### Repo Object
+
+```
+function Repo () {
+ return {
+  'url': URL,
+  'name': String,
+  'description':String,
+  'last_updated': Date,
+  'stars', Number,
+  'language', String,
+  'is_valid': function(){
+    // last_updated 
+    // All fields exists and are of correct type
+    // Strings cannot be empty
+    return Boolean;
+  }
+ }
+}
+
+```
+
+### Event Provider 
+
+```
+EventProvider
+
+EventProvider.init(config, server);
+
+EventProvider.update();
+
+// returns an Array of type Event;
+EventProvider.list();
+
+```
+
 ### Event Object
 
 ```
@@ -46,20 +82,6 @@ function Event() {
  }
 
 }
-```
-
-### Event Provider 
-
-```
-EventProvider
-
-EventProvider.init(config, server);
-
-EventProvider.update();
-
-// returns an Array of type Event;
-EventProvider.list();
-
 ```
 
 ## Endpoints
