@@ -5,10 +5,17 @@
 var wb = require('webuild-main');
 var config = require('config');
 
-wb.init(config).start({port:4000});
-// visit localhost:4000
+wb.init(config);
+
+wb.events();
+wb.repos();
+wb.updateEvents();
+wb.updateRepos();
+wb.cal();
 
 ```
+
+
 
 ## Config file
 
