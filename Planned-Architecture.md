@@ -87,40 +87,40 @@ function Event() {
 
 ## Endpoints
 
-### Web - webuildorg
+### Web - yeoman
 - '/public'
 - '/humans.txt'
 - '/robots.txt'
 - '/sitemap.xml'
 - '/'
 
-### OAuth - plugin
+### OAuth - yeoman
 
 - '/admin'
 - '/callback'
 
-### Calendar - webuildorg
+### Calendar - yeoman
 
 - '/cal'
 
-### Redirect - webuildorg
+### Redirect - yeoman
 
 - '/check'
 
-### API - webuildorg
+### API 
 
-#### Repos
+#### Repos - yeoman
 - '/api/v1/repos'
 - '/api/v1/repos/:language'
 
-#### Events
+#### Events - yeoman
 - '/api/v1/events'
 - '/api/v1/check/:checkdate'
 
-#### Updates 
+#### Updates - yeoman
 - '/api/v1/repos/update'
 - '/api/v1/events/update'
-- '/api/v1/archives/update'
+- '/api/v1/archives/update' - webuildsg
 
 ### Live API - webuildsg
 
