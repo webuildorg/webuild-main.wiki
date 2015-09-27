@@ -67,7 +67,8 @@ function Event() {
   'group_name': String,
   'group_url' : URL,
   'start_time': Date,
-  'end_time' : Date
+  'end_time' : Date,
+  'location' : String,
   'duplicate_events': [Event, Event, ...],
   'formatted_time': function(){
      return String;
