@@ -7,12 +7,12 @@
 ```
 RepoProvider
 
-repoProvider = RepoProvider.init(require(../config.json));
+RepoProvider.init(require(../config.json));
 
-repoProvider.update(cb);
+RepoProvider.update(cb);
 
 // returns an Array of type Repo;
-repoProvider.list();
+RepoProvider.list();
 
 ```
 
@@ -43,12 +43,12 @@ function Repo () {
 ```
 EventProvider
 
-eventProvider = EventProvider.init(config);
+EventProvider.init(config);
 
-eventProvider.update(cb);
+EventProvider.update(cb);
 
 // returns an Array of type Event;
-eventProvider = EventProvider.list();
+EventProvider.list();
 
 ```
 
