@@ -10,7 +10,7 @@ RepoProvider
 // server - an Object of type Express
 RepoProvider.init(require(../config.json), server);
 
-RepoProvider.update();
+RepoProvider.update(cb);
 
 // returns an Array of type Repo;
 RepoProvider.list();
@@ -46,7 +46,7 @@ EventProvider
 
 EventProvider.init(config, server);
 
-EventProvider.update();
+EventProvider.update(cb);
 
 // returns an Array of type Event;
 EventProvider.list();
