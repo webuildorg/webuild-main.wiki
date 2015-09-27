@@ -24,9 +24,15 @@ function Repo () {
   'url': URL,
   'name': String,
   'description':String,
-  'last_updated': Date,
+  'updated_at': Date,
+  'pushed_at': Date,
   'stars', Number,
   'language', String,
+  'owner': {
+     'uid': String,
+     'avatar_url': URL,
+     'profile_url': URL
+  }
   'is_valid': function(){
     // last_updated 
     // All fields exists and are of correct type
