@@ -7,7 +7,7 @@
 ```
 RepoProvider
 
-var repoProvider = RepoProvider.init(require(../config.json));
+repoProvider = RepoProvider.init(require(../config.json));
 
 repoProvider.update(cb);
 
@@ -43,7 +43,7 @@ function Repo () {
 ```
 EventProvider
 
-var eventProvider = EventProvider.init(config);
+eventProvider = EventProvider.init(config);
 
 eventProvider.update(cb);
 
