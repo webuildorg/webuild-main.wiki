@@ -7,8 +7,7 @@
 ```
 RepoProvider
 
-// server - an Object of type Express
-RepoProvider.init(require(../config.json), server);
+RepoProvider.init(require(../config.json));
 
 RepoProvider.update(cb);
 
@@ -44,7 +43,7 @@ function Repo () {
 ```
 EventProvider
 
-EventProvider.init(config, server);
+EventProvider.init(config);
 
 EventProvider.update(cb);
 
